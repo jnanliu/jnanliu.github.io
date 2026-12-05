@@ -1,0 +1,75 @@
+@font-face {
+  font-family: "Maple Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/maple-mono/MapleMono-Regular.ttf.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Maple Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/maple-mono/MapleMono-Medium.ttf.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Maple Mono";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/maple-mono/MapleMono-SemiBold.ttf.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Maple Mono";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/maple-mono/MapleMono-Bold.ttf.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Maple Mono";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/maple-mono/MapleMono-Italic.ttf.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Maple Mono";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/maple-mono/MapleMono-MediumItalic.ttf.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Maple Mono";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../fonts/maple-mono/MapleMono-SemiBoldItalic.ttf.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Maple Mono";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/maple-mono/MapleMono-BoldItalic.ttf.woff2") format("woff2");
+}
+
+html {
+  font-size: 14px;
+}
+
+body {
+  background-color: #fff;
+  padding: 0;
+  font: 400 1rem/1.5 "Maple Mono", "SFMono-Regular", Consolas, monospace;
+  color: #595959;
+  margin: 0;
+}

@@ -1,0 +1,103 @@
+/* Logo rows for experience, education and the open-source project. */
+.affiliation-list {
+  margin: 4px 0 28px;
+}
+
+.affiliation-item {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  column-gap: 22px;
+  align-items: start;
+  margin: 0 0 28px;
+}
+
+.affiliation-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 104px;
+  height: 92px;
+  margin-top: 2px;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.affiliation-logo img {
+  display: block;
+  width: 96px;
+  height: 84px;
+  object-fit: contain;
+}
+
+.affiliation-logo--beihang {
+  background: #043361;
+}
+
+.affiliation-logo--beihang img {
+  width: 76px;
+  height: 76px;
+}
+
+.affiliation-content h3 {
+  margin: 0 0 5px;
+  font-size: 1.125rem;
+  line-height: 1.3;
+}
+
+.affiliation-content p {
+  margin: 0 0 4px;
+}
+
+.affiliation-content .affiliation-date {
+  margin-bottom: 8px;
+}
+
+.project-heading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin-bottom: 5px;
+}
+
+.project-heading h3 {
+  margin: 0;
+}
+
+.github-stars {
+  display: inline-flex;
+  align-items: center;
+}
+
+.github-stars img {
+  display: block;
+  height: 20px;
+  width: auto;
+}
+
+@media screen and (max-width: 480px) {
+  .affiliation-item {
+    grid-template-columns: 72px minmax(0, 1fr);
+    column-gap: 16px;
+    margin-bottom: 26px;
+  }
+
+  .affiliation-logo {
+    width: 72px;
+    height: 76px;
+  }
+
+  .affiliation-logo img {
+    width: 68px;
+    height: 68px;
+  }
+
+  .affiliation-logo--beihang img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .affiliation-content h3 {
+    font-size: 1.0625rem;
+  }
+}

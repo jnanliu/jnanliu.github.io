@@ -1,0 +1,5 @@
+Maple Mono v7.9 — official WOFF2 release.
+Downloaded 2026-12-05.
+https://github.com/subframe7536/maple-font/releases/tag/v7.9
+https://github.com/subframe7536/maple-font/releases/download/v7.9/MapleMono-Woff2.zip
+Normal and italic, weights 400, 500, 600, 700. Files preserved unchanged.
