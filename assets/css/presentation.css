@@ -25,6 +25,19 @@ strong {
   font-size: 13px;
 }
 
+.research-overview p:first-child,
+.research-overview ul {
+  margin-bottom: 10px;
+}
+
+.research-overview ul {
+  padding-left: 1.6em;
+}
+
+.research-overview li + li {
+  margin-top: 6px;
+}
+
 .publications ol.bibliography li {
   min-height: 0;
   margin-bottom: 28px;
