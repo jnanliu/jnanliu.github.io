@@ -2,8 +2,9 @@
   {
     "title": "Stochastic Teacher Intervention for Agentic On-Policy Distillation",
     "authors": "Junnan Liu, Linhao Luo, Zhijun Chen, Qianren Mao, Thuy-Trang Vu, Gholamreza Haffari",
-    "venue": "Arxiv",
-    "year": 2026,
+    "venue": "ICLR",
+    "year": 2027,
+    "status": "accepted",
     "url": "https://arxiv.org/abs/2610.10878",
     "selected": true,
     "topic": "Agent learning",
@@ -20,8 +21,9 @@
   {
     "title": "E³-Orch: Towards Effective, Efficient, and Extensible Agentic Orchestration with Reinforcement Learning",
     "authors": "Junnan Liu, Linhao Luo, Thuy-Trang Vu, Gholamreza Haffari",
-    "venue": "Arxiv",
-    "year": 2026,
+    "venue": "ICLR",
+    "year": 2027,
+    "status": "accepted",
     "url": "https://arxiv.org/abs/2608.04588",
     "selected": true,
     "topic": "Agent orchestration",

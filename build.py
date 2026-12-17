@@ -25,7 +25,12 @@ for p in papers:
     figure_alt = escape(p['figure_alt'], quote=True)
     pdf = escape(p.get('pdf_url', p['figure_source']), quote=True)
     venue_name = p.get('venue_name', venues.get(p['venue']))
-    periodical = f'{escape(venue_name)} <strong>({venue})</strong>' if venue_name else venue
+    year = p['year']
+    if p.get('status') == 'accepted':
+        conference = f'{escape(venue_name)} <strong>({venue} {year})</strong>' if venue_name else f'{venue} {year}'
+        periodical = f'Accepted at the {conference}' if venue_name else f'Accepted at {conference}'
+    else:
+        periodical = f'{escape(venue_name)} <strong>({venue})</strong>, {year}' if venue_name else f'{venue}, {year}'
     bibtex_path = escape(p['bibtex'], quote=True)
     bibtex = escape((ROOT / p['bibtex']).read_text().strip())
     citation_id = 'bibtex-' + Path(p['bibtex']).stem
@@ -44,7 +49,7 @@ for p in papers:
   <div class="col-sm-9">
     <div class="title"><a href="{link}" target="_blank" rel="noopener noreferrer">{title}</a></div>
     <div class="author">{authors}</div>
-    <div class="periodical"><em>{periodical}, {p['year']}.</em></div>
+    <div class="periodical"><em>{periodical}.</em></div>
     <div class="links">
       <a href="{pdf}" class="btn btn-sm z-depth-0" target="_blank" rel="noopener noreferrer">PDF</a>
       {code_link}
