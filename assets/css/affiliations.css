@@ -29,15 +29,6 @@
   object-fit: contain;
 }
 
-.affiliation-logo--beihang {
-  background: #043361;
-}
-
-.affiliation-logo--beihang img {
-  width: 76px;
-  height: 76px;
-}
-
 .affiliation-content h3 {
   margin: 0 0 5px;
   font-size: 1.125rem;
@@ -90,11 +81,6 @@
   .affiliation-logo img {
     width: 68px;
     height: 68px;
-  }
-
-  .affiliation-logo--beihang img {
-    width: 60px;
-    height: 60px;
   }
 
   .affiliation-content h3 {
