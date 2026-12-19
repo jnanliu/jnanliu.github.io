@@ -1,5 +1,5 @@
 /* User-requested typography and figure refinements for Minimal Light. */
-email, pre, code, .bibref {
+pre, code, .bibref {
   font-family: "Maple Mono", "SFMono-Regular", Consolas, monospace;
 }
 
@@ -8,6 +8,7 @@ h1 {
 }
 
 email {
+  font-family: inherit;
   font-size: 0.875rem;
 }
 
@@ -23,6 +24,10 @@ strong {
 .experience-list .affiliation-content p,
 .open-source-item .project-description {
   font-size: 13px;
+}
+
+.intro-text {
+  text-wrap: pretty;
 }
 
 .research-overview p:first-child,
@@ -94,11 +99,13 @@ strong {
 
 .publications ol.bibliography li .title {
   font-weight: 600;
+  text-wrap: balance;
 }
 
 .publications ol.bibliography li .author,
 .publications ol.bibliography li .periodical {
   font-size: 12px;
+  text-wrap: pretty;
 }
 
 .publications .links {

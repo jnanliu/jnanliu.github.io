@@ -1,0 +1,9 @@
+Inter by Rasmus Andersson, distributed via Google Fonts.
+Latin and Latin Extended, upright and italic, variable weights 400–700.
+https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400..700;1,400..700&display=swap
+https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt
+
+inter-italic-latin-ext.woff2  https://fonts.gstatic.com/s/inter/v21/UcC53FwrK3iLTcvneQg7Ca725JhhKnNqk6L3UUMbndwVgHU.woff2
+inter-italic-latin.woff2  https://fonts.gstatic.com/s/inter/v21/UcC53FwrK3iLTcvneQg7Ca725JhhKnNqk6L5UUMbndwV.woff2
+inter-normal-latin-ext.woff2  https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7W0Q5n-wU.woff2
+inter-normal-latin.woff2  https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2
