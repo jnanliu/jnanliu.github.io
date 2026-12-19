@@ -102,6 +102,12 @@ strong {
   text-wrap: balance;
 }
 
+.publications ol.bibliography li:has(#bibtex-stochastic-teacher) .title {
+  text-wrap: wrap;
+  letter-spacing: -0.005em;
+  hyphens: none;
+}
+
 .publications ol.bibliography li .author,
 .publications ol.bibliography li .periodical {
   font-size: 12px;
