@@ -26,11 +26,7 @@ for p in papers:
     pdf = escape(p.get('pdf_url', p['figure_source']), quote=True)
     venue_name = p.get('venue_name', venues.get(p['venue']))
     year = p['year']
-    if p.get('status') == 'accepted':
-        conference = f'{escape(venue_name)} <strong>({venue} {year})</strong>' if venue_name else f'{venue} {year}'
-        periodical = f'Accepted at the {conference}' if venue_name else f'Accepted at {conference}'
-    else:
-        periodical = f'{escape(venue_name)} <strong>({venue})</strong>, {year}' if venue_name else f'{venue}, {year}'
+    periodical = f'{escape(venue_name)} <strong>({venue})</strong>, {year}' if venue_name else f'{venue}, {year}'
     bibtex_path = escape(p['bibtex'], quote=True)
     bibtex = escape((ROOT / p['bibtex']).read_text().strip())
     citation_id = 'bibtex-' + Path(p['bibtex']).stem
