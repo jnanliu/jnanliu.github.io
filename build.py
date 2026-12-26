@@ -6,6 +6,7 @@ from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+SHOW_EDUCATION = False
 papers = json.loads((ROOT / 'data/publications.json').read_text())
 items = []
 venues = {
@@ -63,6 +64,9 @@ for p in papers:
 </div>
 </li>''')
 template = (ROOT / 'template.html').read_text()
+before, rest = template.split('<!-- BEGIN EDUCATION -->\n')
+education, after = rest.split('<!-- END EDUCATION -->\n')
+template = before + (education if SHOW_EDUCATION else '') + after
 assert template.count('<!-- PUBLICATIONS -->') == 1
 (ROOT / 'index.html').write_text(template.replace('<!-- PUBLICATIONS -->', '\n'.join(items)))
 print(f'Built index.html with {len(items)} selected publications and original paper figures.')

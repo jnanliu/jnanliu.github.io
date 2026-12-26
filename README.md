@@ -7,6 +7,7 @@ Built with the original [Minimal Light](https://github.com/yaoyao-liu/minimal-li
 ## Update the homepage
 
 - Edit `template.html` for biography, experience, education, and social links.
+- Education is hidden. To restore it, set `SHOW_EDUCATION = True` in `build.py` and rebuild.
 - Edit `data/publications.json` for selected publications.
 - Add citation files to `assets/bibtex/` and figures to `assets/img/papers/`.
 - Update typography and layout in `assets/css/font.css`, `assets/css/presentation.css`, and `assets/css/affiliations.css`.
